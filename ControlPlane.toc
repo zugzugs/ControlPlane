@@ -1,0 +1,14 @@
+## Interface: 20505
+## Title: ControlPlane
+## Notes: Live crowd-control and interrupt coordination for TBC Anniversary groups.
+## Author: ControlPlane Team
+## Version: 1.0.0
+## SavedVariables: ControlPlaneDB
+## SavedVariablesPerCharacter: ControlPlaneCharDB
+
+Data.lua
+Core.lua
+Comms.lua
+Tracker.lua
+UI.lua
+
